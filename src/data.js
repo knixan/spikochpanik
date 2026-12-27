@@ -1,10 +1,10 @@
-import altan from './assets/altan.webp'
-import fonster from './assets/fonster.webp'
-import kok from './assets/kok.webp'
+import altan from './assets/altan-v2.webp'
+import fonster from './assets/fonster-v2.webp'
+import kok from './assets/kok-v2.webp'
 import stomme from './assets/stomme.webp'
 import tak from './assets/tak.webp'
 import golv from './assets/golv.webp'
-import ladugard from './assets/ladugard.webp'
+import ladugard from './assets/ladugard-v2.webp'
 import takkupa from './assets/takkupa.webp'
 import kokso from './assets/kokso.webp'
 import panel from './assets/panel.webp'
@@ -34,19 +34,19 @@ export const nav = [
 export const services = [
   {
     id: 'altan', name: 'Altan och trädäck', icon: 'deck', image: altan,
-    alt: 'Två korgstolar och ett litet bord på en altan i grönska',
+    alt: 'Trädäck med brett trappstegsparti och räcke vid ett rött trähus',
     text: 'Trädäck, räcken, trappor och pergola. Vi gräver plintarna under frostdjup så att altanen står kvar där vi ställde den.',
     fact: 'Tryckimpregnerat i klass NTR A mot mark och NTR AB ovan mark.',
   },
   {
     id: 'fonster', name: 'Fönster och dörrar', icon: 'window', image: fonster,
-    alt: 'Vit träfasad med spröjsade fönster och rött tegeltak',
+    alt: 'Spröjsat fönster och grön ytterdörr på en röd träfasad',
     text: 'Byte eller renovering av fönster, ytterdörrar och altandörrar. Nya foder, rätt drevning och inget mer drag i nacken.',
     fact: 'Vi mäter varje öppning på plats innan något beställs.',
   },
   {
     id: 'kok', name: 'Kök och inredning', icon: 'cabinet', image: kok,
-    alt: 'Ljust kök med vita luckor, trägolv och stort fönster',
+    alt: 'Kök med salviagröna luckor och bänkskiva i ek',
     text: 'Köksmontage, platsbyggda garderober, bokhyllor och trappor. Lådorna stängs mjukt även när du inte gör det.',
     fact: 'Vattentätt underlag under diskbänk, kyl och diskmaskin.',
   },
@@ -130,7 +130,7 @@ export const standards = [
 export const projects = [
   { title: 'Lockpanel i djupblått', place: 'Skänninge', type: 'Utomhus', image: panel, alt: 'Blåmålad stående träpanel', text: 'Ny panel, luftspalt och vindskydd på en 60-talsvilla.' },
   { title: 'Kök med plats för alla', place: 'Mantorp', type: 'Inomhus', image: kokso, alt: 'Ljust nyrenoverat kök med köksö i ek och öppning mot vardagsrum', text: 'Vägg borttagen, balk inlagd och kök monterat.' },
-  { title: 'Fönster i gammal ladugård', place: 'Väderstad', type: 'Utomhus', image: ladugard, alt: 'Öppet vitt fönster i mörk träfasad', text: 'Handgjorda bågar som passar in i den gamla fasaden.' },
+  { title: 'Fönster i gammal ladugård', place: 'Väderstad', type: 'Utomhus', image: ladugard, alt: 'Litet fyrkantigt vitt fönster med fyra rutor på en faluröd ladugård', text: 'Handgjorda bågar som passar in i den gamla fasaden.' },
   { title: 'Takkupa mot söder', place: 'Boxholm', type: 'Stomme och tak', image: takkupa, alt: 'Röd svensk trävilla med tegeltak och nybyggd takkupa med vitt fönster', text: 'Vinden blev sovrum med ljus och ståhöjd.' },
   { title: 'Altan i varm träton', place: 'Vadstena', type: 'Utomhus', image: trall, alt: 'Mörkoljat trädäck sett ovanifrån', text: 'Raka skruvrader och jämna springor hela vägen.' },
   { title: 'Tillbyggnad på 24 kvadrat', place: 'Mjölby', type: 'Stomme och tak', image: reglar, alt: 'Tillbyggnad med regelstomme och takstolar vid en röd svensk villa', text: 'Stomme rest och under tak på två veckor.' },

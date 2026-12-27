@@ -19,7 +19,7 @@ export default function Header() {
         <div className="wrap">
           <span><Icon name="clock" size={16} /> {company.hours}</span>
           <a href={`mailto:${company.email}`}><Icon name="mail" size={16} /> {company.email}</a>
-          <a className="topbar-urgent" href={company.urgentHref}><Icon name="alert" size={16} /> Akut? Ring {company.urgentPhone}</a>
+          <a className="topbar-urgent" href={company.urgentHref}><Icon name="alert" size={16} /> Panik? Ring {company.urgentPhone}</a>
         </div>
       </div>
       <header className="header">

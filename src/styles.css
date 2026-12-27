@@ -241,8 +241,7 @@ h1 > span { display: block; }
 .person-spik { background: var(--yellow); }
 .person-panik { background: #8fc0f5; }
 .craft { position: relative; grid-column: 1 / -1; }
-.craft img { width: 100%; height: clamp(260px, 34vw, 440px); object-fit: cover; object-position: 50% 60%; border-radius: 6px; }
-.craft figcaption { position: absolute; left: 0; bottom: 0; max-width: 90%; padding: 16px 24px 12px 0; background: #fff; border-top-right-radius: 6px; color: var(--ink); font: 700 clamp(1.25rem, 2.4vw, 1.9rem)/1.15 var(--display); }
+.craft img { width: 100%; height: clamp(260px, 34vw, 440px); object-fit: cover; object-position: 50% 25%; border-radius: 6px; }
 
 /* Frågor */
 .faq { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
@@ -285,7 +284,9 @@ details p { max-width: 65ch; padding-bottom: 22px; }
 .footer nav h2 { column-span: all; }
 .footer a { display: block; padding-block: 9px; text-decoration: none; overflow-wrap: anywhere; }
 .footer a:hover { color: #fff; text-decoration: underline; }
-.footer p.small { margin-top: 36px; }
+.footer-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; margin-top: 36px; }
+.footer-end a { display: inline-block; padding-block: 12px; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.footer-end a:hover { color: var(--yellow); }
 .mobile-bar { display: none; }
 
 @media (max-width: 1080px) {

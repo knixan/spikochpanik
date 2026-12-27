@@ -19,7 +19,10 @@ export default function Footer() {
             <p>{company.address}<br />{company.hours}</p>
           </div>
         </div>
-        <p className="wrap small">Fiktiv designmockup. Företaget, kontaktuppgifterna och projekten är påhittade.</p>
+        <div className="wrap small footer-end">
+          <p>Fiktiv designmockup. Företaget, kontaktuppgifterna och projekten är påhittade.</p>
+          <p>Kod och Design <a href="https://kodochdesign.se">Josefine Eriksson</a></p>
+        </div>
       </footer>
       <div className="mobile-bar">
         <a href={company.phoneHref}><Icon name="phone" size={20} /> Ring</a>

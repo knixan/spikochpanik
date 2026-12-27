@@ -29,7 +29,6 @@ export default function About() {
           </article>
           <figure className="craft">
             <img src={facadeWork} alt="Byggsnickare kontrollerar att den röda träpanelen sitter i lod med ett vattenpass" loading="lazy" />
-            <figcaption>Skämten är tecknade. Hantverket är på riktigt.</figcaption>
           </figure>
         </div>
       </div>
